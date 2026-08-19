@@ -1,0 +1,6 @@
+{
+  "name": "Minimalist Login & Dashboard",
+  "description": "A clean, minimalistic login interface and dashboard with header, side navigation, and content placeholder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
